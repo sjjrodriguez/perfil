@@ -22,12 +22,11 @@ class PerfilViewModel : ViewModel() {
             pasatiempos = listOf("Ver series", "Jugar videojuegos", "Cocinar"),
             deportes = listOf("Fútbol", "Ciclismo", "Natación"),
             intereses = listOf("Inteligencia Artificial", "Apps móviles", "Videojuegos"),
-            imagenUrl = "https://www.shutterstock.com/image-vector/avatar-gender-neutral-silhouette-vector-600nw-2470054311.jpg"
+            imagenUrl = "https://lh3.googleusercontent.com/u/0/d/1CC47wsD9GFmSWSj2K8W5IcPRQiRqDV-C"
         )
     )
     val perfil: StateFlow<Perfil> = _perfil
 
-    // Estado para mostrar/ocultar secciones
     private val _seccionVisible = MutableStateFlow("hobbies")
     val seccionVisible: StateFlow<String> = _seccionVisible
 
